@@ -1,0 +1,469 @@
+[
+  {
+    "storeCode": "SX001",
+    "categories": [
+      {
+        "categoryId": "BURGER",
+        "categoryName": "招牌汉堡",
+        "items": [
+          {
+            "mealCode": "SX_BG001",
+            "mealName": "星选招牌双层牛堡",
+            "description": "精选180g澳洲牛肉双层，搭配星选特制酱料、生菜、番茄，扎实过瘾",
+            "price": 22.9,
+            "originalPrice": 25.9,
+            "available": true,
+            "tags": ["热销", "招牌"]
+          },
+          {
+            "mealCode": "SX_BG002",
+            "mealName": "脆皮嫩鸡堡",
+            "description": "低温慢腌鸡腿肉，外酥内嫩，搭配蜂蜜芥末酱",
+            "price": 17.9,
+            "originalPrice": 19.9,
+            "available": true,
+            "tags": ["新品"]
+          },
+          {
+            "mealCode": "SX_BG003",
+            "mealName": "芝士培根牛堡",
+            "description": "单层牛肉配浓郁车打芝士和烟熏培根，层次丰富",
+            "price": 20.9,
+            "originalPrice": 23.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_BG004",
+            "mealName": "蘑菇瑞士芝士堡",
+            "description": "牛肉配焦糖炒蘑菇和瑞士芝士，风味独特",
+            "price": 23.9,
+            "originalPrice": 26.9,
+            "available": true,
+            "tags": ["限定"]
+          }
+        ]
+      },
+      {
+        "categoryId": "SET",
+        "categoryName": "超值套餐",
+        "items": [
+          {
+            "mealCode": "SX_SET001",
+            "mealName": "招牌双层牛堡套餐",
+            "description": "星选招牌双层牛堡 + 薯条(中) + 饮料(中)，超值组合",
+            "price": 31.9,
+            "originalPrice": 36.7,
+            "available": true,
+            "tags": ["热销", "推荐"]
+          },
+          {
+            "mealCode": "SX_SET002",
+            "mealName": "脆皮嫩鸡堡套餐",
+            "description": "脆皮嫩鸡堡 + 薯条(中) + 饮料(中)",
+            "price": 27.9,
+            "originalPrice": 31.7,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SET003",
+            "mealName": "芝士培根牛堡套餐",
+            "description": "芝士培根牛堡 + 薯条(中) + 饮料(中)",
+            "price": 29.9,
+            "originalPrice": 33.7,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "SNACK",
+        "categoryName": "小食配餐",
+        "items": [
+          {
+            "mealCode": "SX_SN001",
+            "mealName": "黄金薯条(大)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 11.9,
+            "originalPrice": 13.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN002",
+            "mealName": "黄金薯条(中)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 8.9,
+            "originalPrice": 10.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN003",
+            "mealName": "星选鸡块(6块)",
+            "description": "香脆多汁，搭配甜辣或番茄酱",
+            "price": 15.9,
+            "originalPrice": 17.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN004",
+            "mealName": "玉米杯",
+            "description": "香甜玉米粒",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "DRINK",
+        "categoryName": "饮品",
+        "items": [
+          {
+            "mealCode": "SX_DR001",
+            "mealName": "可乐(中)",
+            "description": "经典可口可乐",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_DR002",
+            "mealName": "雪碧(中)",
+            "description": "清爽柠檬味汽水",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_DR003",
+            "mealName": "鲜榨橙汁",
+            "description": "100%新鲜橙子现榨",
+            "price": 11.9,
+            "originalPrice": 14.9,
+            "available": true,
+            "tags": ["健康"]
+          },
+          {
+            "mealCode": "SX_DR004",
+            "mealName": "星选奶昔(草莓)",
+            "description": "浓郁草莓奶昔，星选特色",
+            "price": 13.9,
+            "originalPrice": 15.9,
+            "available": true,
+            "tags": ["特色"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "storeCode": "SX002",
+    "categories": [
+      {
+        "categoryId": "BURGER",
+        "categoryName": "招牌汉堡",
+        "items": [
+          {
+            "mealCode": "SX_BG001",
+            "mealName": "星选招牌双层牛堡",
+            "description": "精选180g澳洲牛肉双层，搭配星选特制酱料、生菜、番茄，扎实过瘾",
+            "price": 22.9,
+            "originalPrice": 25.9,
+            "available": true,
+            "tags": ["热销", "招牌"]
+          },
+          {
+            "mealCode": "SX_BG002",
+            "mealName": "脆皮嫩鸡堡",
+            "description": "低温慢腌鸡腿肉，外酥内嫩，搭配蜂蜜芥末酱",
+            "price": 17.9,
+            "originalPrice": 19.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_BG003",
+            "mealName": "芝士培根牛堡",
+            "description": "单层牛肉配浓郁车打芝士和烟熏培根，层次丰富",
+            "price": 20.9,
+            "originalPrice": 23.9,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "SET",
+        "categoryName": "超值套餐",
+        "items": [
+          {
+            "mealCode": "SX_SET001",
+            "mealName": "招牌双层牛堡套餐",
+            "description": "星选招牌双层牛堡 + 薯条(中) + 饮料(中)，超值组合",
+            "price": 31.9,
+            "originalPrice": 36.7,
+            "available": true,
+            "tags": ["热销", "推荐"]
+          },
+          {
+            "mealCode": "SX_SET002",
+            "mealName": "脆皮嫩鸡堡套餐",
+            "description": "脆皮嫩鸡堡 + 薯条(中) + 饮料(中)",
+            "price": 27.9,
+            "originalPrice": 31.7,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "SNACK",
+        "categoryName": "小食配餐",
+        "items": [
+          {
+            "mealCode": "SX_SN001",
+            "mealName": "黄金薯条(大)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 11.9,
+            "originalPrice": 13.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN002",
+            "mealName": "黄金薯条(中)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 8.9,
+            "originalPrice": 10.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN003",
+            "mealName": "星选鸡块(6块)",
+            "description": "香脆多汁，搭配甜辣或番茄酱",
+            "price": 15.9,
+            "originalPrice": 17.9,
+            "available": false,
+            "tags": ["售罄"]
+          }
+        ]
+      },
+      {
+        "categoryId": "DRINK",
+        "categoryName": "饮品",
+        "items": [
+          {
+            "mealCode": "SX_DR001",
+            "mealName": "可乐(中)",
+            "description": "经典可口可乐",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_DR002",
+            "mealName": "雪碧(中)",
+            "description": "清爽柠檬味汽水",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "storeCode": "SX003",
+    "categories": [
+      {
+        "categoryId": "BURGER",
+        "categoryName": "招牌汉堡",
+        "items": [
+          {
+            "mealCode": "SX_BG001",
+            "mealName": "星选招牌双层牛堡",
+            "description": "精选180g澳洲牛肉双层，搭配星选特制酱料、生菜、番茄，扎实过瘾",
+            "price": 22.9,
+            "originalPrice": 25.9,
+            "available": true,
+            "tags": ["热销", "招牌"]
+          },
+          {
+            "mealCode": "SX_BG003",
+            "mealName": "芝士培根牛堡",
+            "description": "单层牛肉配浓郁车打芝士和烟熏培根，层次丰富",
+            "price": 20.9,
+            "originalPrice": 23.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_BG004",
+            "mealName": "蘑菇瑞士芝士堡",
+            "description": "牛肉配焦糖炒蘑菇和瑞士芝士，风味独特",
+            "price": 23.9,
+            "originalPrice": 26.9,
+            "available": true,
+            "tags": ["限定"]
+          }
+        ]
+      },
+      {
+        "categoryId": "SET",
+        "categoryName": "超值套餐",
+        "items": [
+          {
+            "mealCode": "SX_SET001",
+            "mealName": "招牌双层牛堡套餐",
+            "description": "星选招牌双层牛堡 + 薯条(中) + 饮料(中)，超值组合",
+            "price": 31.9,
+            "originalPrice": 36.7,
+            "available": true,
+            "tags": ["推荐"]
+          }
+        ]
+      },
+      {
+        "categoryId": "SNACK",
+        "categoryName": "小食配餐",
+        "items": [
+          {
+            "mealCode": "SX_SN001",
+            "mealName": "黄金薯条(大)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 11.9,
+            "originalPrice": 13.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN002",
+            "mealName": "黄金薯条(中)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 8.9,
+            "originalPrice": 10.9,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "DRINK",
+        "categoryName": "饮品",
+        "items": [
+          {
+            "mealCode": "SX_DR001",
+            "mealName": "可乐(中)",
+            "description": "经典可口可乐",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_DR004",
+            "mealName": "星选奶昔(草莓)",
+            "description": "浓郁草莓奶昔，星选特色",
+            "price": 13.9,
+            "originalPrice": 15.9,
+            "available": true,
+            "tags": ["特色"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "storeCode": "SX004",
+    "categories": [
+      {
+        "categoryId": "BURGER",
+        "categoryName": "招牌汉堡",
+        "items": [
+          {
+            "mealCode": "SX_BG001",
+            "mealName": "星选招牌双层牛堡",
+            "description": "精选180g澳洲牛肉双层，搭配星选特制酱料、生菜、番茄，扎实过瘾",
+            "price": 22.9,
+            "originalPrice": 25.9,
+            "available": true,
+            "tags": ["热销", "招牌"]
+          },
+          {
+            "mealCode": "SX_BG002",
+            "mealName": "脆皮嫩鸡堡",
+            "description": "低温慢腌鸡腿肉，外酥内嫩，搭配蜂蜜芥末酱",
+            "price": 17.9,
+            "originalPrice": 19.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_BG003",
+            "mealName": "芝士培根牛堡",
+            "description": "单层牛肉配浓郁车打芝士和烟熏培根，层次丰富",
+            "price": 20.9,
+            "originalPrice": 23.9,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "SET",
+        "categoryName": "超值套餐",
+        "items": [
+          {
+            "mealCode": "SX_SET001",
+            "mealName": "招牌双层牛堡套餐",
+            "description": "星选招牌双层牛堡 + 薯条(中) + 饮料(中)，超值组合",
+            "price": 31.9,
+            "originalPrice": 36.7,
+            "available": true,
+            "tags": ["热销"]
+          },
+          {
+            "mealCode": "SX_SET002",
+            "mealName": "脆皮嫩鸡堡套餐",
+            "description": "脆皮嫩鸡堡 + 薯条(中) + 饮料(中)",
+            "price": 27.9,
+            "originalPrice": 31.7,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "SNACK",
+        "categoryName": "小食配餐",
+        "items": [
+          {
+            "mealCode": "SX_SN001",
+            "mealName": "黄金薯条(大)",
+            "description": "现炸金黄薯条，外脆内软",
+            "price": 11.9,
+            "originalPrice": 13.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_SN003",
+            "mealName": "星选鸡块(6块)",
+            "description": "香脆多汁，搭配甜辣或番茄酱",
+            "price": 15.9,
+            "originalPrice": 17.9,
+            "available": true
+          }
+        ]
+      },
+      {
+        "categoryId": "DRINK",
+        "categoryName": "饮品",
+        "items": [
+          {
+            "mealCode": "SX_DR001",
+            "mealName": "可乐(中)",
+            "description": "经典可口可乐",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          },
+          {
+            "mealCode": "SX_DR002",
+            "mealName": "雪碧(中)",
+            "description": "清爽柠檬味汽水",
+            "price": 7.9,
+            "originalPrice": 9.9,
+            "available": true
+          }
+        ]
+      }
+    ]
+  }
+]
